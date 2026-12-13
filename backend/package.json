@@ -1,5 +1,6 @@
 {
   "name": "backend",
+  "private": true,
   "type": "module",
   "version": "1.0.0",
   "main": "index.js",
@@ -9,7 +10,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "FSL-1.1-MIT",
   "description": "",
   "dependencies": {
     "@clerk/clerk-sdk-node": "^4.12.5",
